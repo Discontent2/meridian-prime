@@ -35,6 +35,15 @@ The formal naming register is consistent with **Anticlinal Craton**, without imp
 
 The naming decision does not change the existing Prime Ops descent, Prime Plateau staging shelf, Great Cut / Cataract Ladder provisional names, lower Dry Circuit routes, or Mirror Basin adjacency. Seasonal ecology, jurisdiction, and protected mysteries remain unchanged.
 
+## Volcanic Trap Provinces
+
+Two distinct trap provinces exist within the wider Meridional Arch, inspired by terrestrial flood-basalt landscapes:
+
+- **[Stygian Traps](stygian-traps.md):** ancient, dormant volcanic province in a distant region of the Arch.
+- **[Cimmerian Traps](cimmerian-traps.md):** volcanic province with active fissures in the main timeline.
+
+Both locations are owner-approved main canon as of 2026-12-19. Their exact positions, separation, geological relationship, eruption histories, and ecology remain open. Do not assume a common volcanic source or a link to the Core.
+
 ## Open Geological Questions
 
 Do not lock the Arch's formation mechanism, age, structural boundaries, exact orientation or extent, or relationship to the Craton and basin geology without separate approval.
