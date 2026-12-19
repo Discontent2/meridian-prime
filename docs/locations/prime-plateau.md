@@ -6,7 +6,7 @@
 
 ## Core Canon
 
-The **Prime Plateau** is a major mid-elevation plateau / shelf system on the Meridian Prime Escarpment Continent.
+The **Prime Plateau** is a major mid-elevation plateau / shelf system on the [Meridional Arch](meridional-arch.md), the continental-scale geological formation commonly called the Escarpment Continent.
 
 It sits below high Prime Ops / escarpment territory and above the lower basin routes leading toward the Mirror Basin, Hydropolis, Craton approaches, and Dry Circuit lowlands.
 

@@ -22,6 +22,18 @@ Canon routing principle:
 
 ---
 
+## Major Geological Formations
+
+### Meridional Arch
+
+**MAIN CANON, OWNER-APPROVED, EXPANDABLE**
+
+The **Meridional Arch** is the formal geological designation of the elevated continental formation previously described as the Escarpment Continent. **The Escarpment** is its exposed margin and common regional name. Prime Ops occupies its high territory; the Prime Plateau is its intermediate shelf. The Great Cut remains a provisional canyon-system name.
+
+File: [`docs/locations/meridional-arch.md`](meridional-arch.md)
+
+---
+
 ## Major Civilization Spaces
 
 ### Anticlinal Craton

@@ -6,6 +6,12 @@ This document is the working atlas for Meridian Prime, The Lodestar, Aeonos, Ã Ã
 
 ---
 
+## Geological Naming Reference
+
+**Meridional Arch** is the owner-approved formal geological name for the elevated continental formation commonly referred to as the Escarpment Continent. **The Escarpment** denotes its exposed margin and remains its common regional name. See the [Meridional Arch canon dossier](locations/meridional-arch.md) for the naming hierarchy and geological guardrails.
+
+---
+
 ## Location Dossier Template
 
 **Canon Status:**

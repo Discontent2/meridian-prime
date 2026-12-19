@@ -53,6 +53,8 @@ Canon line:
 
 ## Core Route Spine
 
+The **Meridional Arch** is the formal geological name of the elevated continental formation underlying Prime Ops and the Prime Plateau. The Escarpment is its exposed margin and common regional name. This naming does not change route topology. See [Meridional Arch](../locations/meridional-arch.md).
+
 Current human-to-basin descent spine at topology level:
 
 ```text

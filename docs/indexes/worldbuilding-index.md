@@ -5,6 +5,7 @@
 
 | Concept | File | Region / Domain | Type | Canon Status | Key Tags |
 |---|---|---|---|---|---|
+| Meridional Arch | `docs/locations/meridional-arch.md` | Escarpment Continent / Prime Ops | Continental geological formation and naming hierarchy | Owner-Approved Canon | `meridional-arch`, `escarpment`, `high-escarpment`, `escarpment-continent`, `prime-plateau` |
 | Craton Geodeums | `docs/worldbuilding/craton/craton-geodeums.md` | Craton / Craton-adjacent | Stone-governed public contest and judgment architecture | Owner-Approved Canon Concept | `craton-geodeum`, `geodeum`, `arena-geodeum`, `judgment-geodeum`, `trial-by-stone`, `stone-judgment`, `public-contest-chamber` |
 | Geodeum Mech Arenas and Stonejaw's Lift Rig | `docs/worldbuilding/craton/geodeum-mech-arenas-and-stonejaws-lift-rig.md` | Craton / Geodeums / Stonebound culture | Mech Geodeum subtype and Dragulies machine patch | Owner-Approved Canon Patch | `mech-geodeum`, `craton-mech`, `stonejaws-lift-rig`, `dragulies-mech`, `loader-frame`, `lift-rig`, `modified-heavy-equipment` |
 | Stonejaw's Lift Rig Full Design | `docs/worldbuilding/craton/stonejaws-lift-rig-full-design.md` | Craton / Mech Geodeums / Dragulies | Full machine design document for Dragulies's loader-type Geodeum mech | Owner-Approved Canon Design Document | `stonejaws-lift-rig`, `dragulies-mech`, `tyranosapien-operator-cradle`, `loader-type-geodeum-mech`, `construction-born-arena-rig`, `steampunk-industrial-styling` |
@@ -13,6 +14,11 @@
 ## Search Terms
 
 ```text
+Meridional Arch
+Escarpment Continent
+High Escarpment Continent
+High Escarpment
+Prime Ops Escarpment Sphere
 Craton Geodeum
 Craton Geodeums
 Geodeum
