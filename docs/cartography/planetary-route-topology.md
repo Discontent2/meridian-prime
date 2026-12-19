@@ -91,6 +91,22 @@ Canon principle:
 
 ---
 
+## Remote Arch / Volcanic Provinces Branch
+
+Relative route topology (not to scale; no exact route alignment or compass direction established):
+
+```text
+Established human settlement sphere of the Meridional Arch
+  ├─ Direct approach through Cimmerian Traps (hazardous, uncommon)
+  └─ Detour around Cimmerian Traps (usual approach)
+       ↓
+     Distant Stygian Traps (rarely visited due to distance)
+```
+
+The [Cimmerian Traps](../locations/cimmerian-traps.md) occupy intervening territory on the approach to the [Stygian Traps](../locations/stygian-traps.md). Active fissures and hazardous navigation favor a bypass. The Stygian Traps are more remote, and the detour reinforces their isolation. This does not establish a connection to the main Dry Circuit spine, a particular bypass road, distances, or travel times.
+
+---
+
 ## Hydropolis / Mirror Basin Branch
 
 ```text

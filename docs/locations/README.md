@@ -38,13 +38,13 @@ File: [`docs/locations/meridional-arch.md`](meridional-arch.md)
 
 **MAIN CANON, OWNER-APPROVED, EXPANDABLE**
 
-Ancient, dormant volcanic trap province of the Meridional Arch. File: [Stygian Traps](stygian-traps.md).
+Ancient, dormant volcanic trap province of the Meridional Arch, farther from the established human settlement sphere and rarely visited because of distance. The usual approach detours around the intervening Cimmerian Traps. File: [Stygian Traps](stygian-traps.md).
 
 ### Cimmerian Traps
 
 **MAIN CANON, OWNER-APPROVED, EXPANDABLE**
 
-Distinct volcanic trap province of the Meridional Arch with active fissures. File: [Cimmerian Traps](cimmerian-traps.md).
+Distinct volcanic trap province of the Meridional Arch with active fissures, lying on the approach toward the more remote Stygian Traps. Hazardous to navigate; travelers usually go around it. File: [Cimmerian Traps](cimmerian-traps.md).
 
 ---
 

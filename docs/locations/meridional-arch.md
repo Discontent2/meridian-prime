@@ -44,6 +44,12 @@ Two distinct trap provinces exist within the wider Meridional Arch, inspired by 
 
 Both locations are owner-approved main canon as of 2026-12-19. Their exact positions, separation, geological relationship, eruption histories, and ecology remain open. Do not assume a common volcanic source or a link to the Core.
 
+### Relative geography and access
+
+The Stygian Traps lie farther from the established human settlement sphere of the Arch than the Cimmerian Traps. Distance alone makes visits to the Stygian Traps rare. The Cimmerian Traps occupy intervening territory on the approach toward the Stygian Traps; their active fissures and hazardous terrain make direct crossings dangerous. Travelers most commonly detour around the Cimmerian Traps rather than cross them. This adds travel distance and reinforces the remoteness of the Stygian Traps.
+
+This is relative route topology, not a finalized compass direction, distance, border, or mapped bypass. See [Planetary Route Topology](../cartography/planetary-route-topology.md).
+
 ## Open Geological Questions
 
 Do not lock the Arch's formation mechanism, age, structural boundaries, exact orientation or extent, or relationship to the Craton and basin geology without separate approval.
